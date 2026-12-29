@@ -16,9 +16,9 @@ python = ">=3.9"
 colorama = "^0.4.4"
 
 [tool.poetry.group.dev.dependencies]
-pylint = "*"
-black = "*"
-pytest = "*"
+pylint = { version = ">=4.0.9", python = ">=3.10" }
+black = { version = ">=26.10.1", python = ">=3.10" }
+pytest = { version = ">=9.0.3", python = ">=3.10" }
 
 [tool.chuy]
 format = "poetry run black ."
