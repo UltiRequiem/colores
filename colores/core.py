@@ -17,7 +17,7 @@ def setup_colorama() -> None:
     """
     Execute init function of Colorama. This is not necessary in Linux or Darwin.
     """
-    if "win" in sys.platform:
+    if sys.platform.startswith("win"):
         colorama.init()
 
 
@@ -28,9 +28,7 @@ def colorized_input(text: str, color: str = YELLOW) -> str:
     return input(f" {color}{text} ")
 
 
-def colorized_print(
-    text: str, color: str = BLUE, brightness: str = colorama.Style.NORMAL, **kwargs
-) -> None:
+def colorized_print(text: str, color: str = BLUE, brightness: str = colorama.Style.NORMAL, **kwargs) -> None:
     """
     Print the text with colors.
     """
