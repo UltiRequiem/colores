@@ -25,4 +25,4 @@ and are well documented.
 
 ### License
 
-This project is licensed under the [MIT License](./LICENSE.md)
+This project is licensed under the [MIT License](https://github.com/UltiRequiem/colores/blob/master/LICENSE.md)
